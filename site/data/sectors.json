@@ -34,11 +34,6 @@
 "sub": "Semiconductors",
 "added": "2017-03-20"
 },
-"AES": {
-"s": "Utilities",
-"sub": "Independent Power Producers & Energy Traders",
-"added": "1998-10-02"
-},
 "AFL": {
 "s": "Financials",
 "sub": "Life & Health Insurance",
@@ -308,11 +303,6 @@
 "s": "Consumer Discretionary",
 "sub": "Computer & Electronics Retail",
 "added": "1999-06-29"
-},
-"TECH": {
-"s": "Health Care",
-"sub": "Life Sciences Tools & Services",
-"added": "2021-08-30"
 },
 "BIIB": {
 "s": "Health Care",
@@ -1969,6 +1959,11 @@
 "sub": "Investment Banking & Brokerage",
 "added": "2025-09-22"
 },
+"RKT": {
+"s": "Financials",
+"sub": "Commercial & Residential Mortgage Finance",
+"added": "2026-12-04"
+},
 "ROK": {
 "s": "Industrials",
 "sub": "Electrical Components & Equipment",
@@ -2038,6 +2033,11 @@
 "s": "Information Technology",
 "sub": "Systems Software",
 "added": "2019-11-21"
+},
+"SN": {
+"s": "Consumer Discretionary",
+"sub": "Household Appliances",
+"added": "2026-12-02"
 },
 "SHW": {
 "s": "Materials",
