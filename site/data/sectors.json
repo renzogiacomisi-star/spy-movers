@@ -64,11 +64,6 @@
 "sub": "Specialty Chemicals",
 "added": "2016-07-01"
 },
-"ARE": {
-"s": "Real Estate",
-"sub": "Office REITs",
-"added": "2017-03-20"
-},
 "ALGN": {
 "s": "Health Care",
 "sub": "Health Care Supplies",
@@ -483,6 +478,11 @@
 "s": "Communication Services",
 "sub": "Cable & Satellite",
 "added": "2016-09-08"
+},
+"LNG": {
+"s": "Energy",
+"sub": "Oil & Gas Storage & Transportation",
+"added": "2026-12-21"
 },
 "CVX": {
 "s": "Energy",
@@ -1599,11 +1599,6 @@
 "sub": "Investment Banking & Brokerage",
 "added": "1993-07-29"
 },
-"MOS": {
-"s": "Materials",
-"sub": "Fertilizers & Agricultural Chemicals",
-"added": "2011-09-26"
-},
 "MSI": {
 "s": "Information Technology",
 "sub": "Communications Equipment",
@@ -1968,6 +1963,11 @@
 "s": "Industrials",
 "sub": "Electrical Components & Equipment",
 "added": "2000-03-12"
+},
+"ROIV": {
+"s": "Health Care",
+"sub": "Biotechnology",
+"added": "2026-12-21"
 },
 "ROL": {
 "s": "Industrials",
